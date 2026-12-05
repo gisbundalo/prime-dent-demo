@@ -1,0 +1,14 @@
+{
+  "name": "PRIME DENT",
+  "short_name": "PRIME DENT",
+  "description": "Program za stomatološke ordinacije",
+  "lang": "sr-Latn",
+  "start_url": "./#/danas",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf5f7",
+  "theme_color": "#b4536f",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
